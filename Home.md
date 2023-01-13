@@ -16,7 +16,7 @@ Hey! My name is Ben and I'm in my last semester at the University of Toronto. I'
 
 ## Journal Entries
 
-* [Entry Format](https://github.com/bcb420-2023/BenjaminTudor_Price/wiki/Home/Entry-Format)
+* [Entry Format](https://github.com/bcb420-2023/BenjaminTudor_Price/wiki/Entry-Format)
 
 ### Setup
 
