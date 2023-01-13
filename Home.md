@@ -20,14 +20,14 @@ Hey! My name is Ben and I'm in my last semester at the University of Toronto. I'
 
 ### Setup
 
-*
+* [Wiki Editing](https://github.com/bcb420-2023/BenjaminTudor_Price/wiki/Wiki-Editing)
 *
 
 ## Assignment Entries
 
-* [Assignment 1](https://github.com/bcb420-2023/BenjaminTudor_Price/wiki/Home/Assignment-1)
-* [Assignment 2](https://github.com/bcb420-2023/BenjaminTudor_Price/wiki/Home/Assignment-2)
-* [Assignment 3](https://github.com/bcb420-2023/BenjaminTudor_Price/wiki/Home/Assignment-3)
+* [Assignment 1](https://github.com/bcb420-2023/BenjaminTudor_Price/wiki/Assignment-1)
+* [Assignment 2](https://github.com/bcb420-2023/BenjaminTudor_Price/wiki/Assignment-2)
+* [Assignment 3](https://github.com/bcb420-2023/BenjaminTudor_Price/wiki/Assignment-3)
 
 
 ## Misc. Useful Links
