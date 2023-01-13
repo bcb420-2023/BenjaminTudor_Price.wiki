@@ -1,6 +1,6 @@
 # Benjamin Tudor Price
 
-[Email](benjamin.tudorprice@mail.utoronto.ca)
+Email: benjamin.tudorprice@mail.utoronto.ca
 
 ## About Me
 
