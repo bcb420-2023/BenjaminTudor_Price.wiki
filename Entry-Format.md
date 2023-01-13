@@ -1,22 +1,22 @@
-= Activity Name
+# Activity Name
 
-== Objective
+## Objective
 **insert objective here**
 
-== Time Estimate
+## Time Estimate
 * Estimated Time Required:
 * Actual Time Required:
 * Start Date:
 * Finish Date:
 
-== To-Do
+## To-Do
 **outline of subtasks required to finish this task**
 
-== Progress
+## Progress
 **interesting observations, or things you'd like to remember. if writing code, include reproducible procedures.**
 
 
-=== Conclusion and outlook===
+## Conclusion and outlook
 
 **What did you learn, what would you do differently next time.**
 
