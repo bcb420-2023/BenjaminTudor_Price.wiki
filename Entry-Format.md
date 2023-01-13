@@ -20,4 +20,3 @@
 
 **What did you learn, what would you do differently next time.**
 
-{{CC-BY}}
