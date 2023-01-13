@@ -6,7 +6,7 @@ Email: benjamin.tudorprice@mail.utoronto.ca
 
 Hey! My name is Ben and I'm in my last semester at the University of Toronto. I'm 21 and am a member of University College. Like many of you, I'm eagerly waiting for the results of my graduate school applications - will update the wiki when I figure out what I'm doing next year!
 
-### Programs: 
+### Programs
 * Bioinformatics Specialist
 * Molecular Genetics Major 
 * Computer Science Minor
