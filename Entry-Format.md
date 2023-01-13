@@ -1,3 +1,5 @@
+__TOC__
+
 <!-- HTML comments will not be rendered by the wiki. -->
 
 <div class="b1">
