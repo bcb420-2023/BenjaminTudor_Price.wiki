@@ -11,9 +11,15 @@ Hey! My name is Ben and I'm in my last semester at the University of Toronto. I'
 * Molecular Genetics Major 
 * Computer Science Minor
 
+## Links
+* [Insights](https://github.com/bcb420-2023/BenjaminTudor_Price/Insights)
+
 ## Journal Entries
 
 * [Entry Format](https://github.com/bcb420-2023/BenjaminTudor_Price/wiki/Home/Entry-Format)
+
+### Setup
+
 *
 *
 
@@ -24,7 +30,7 @@ Hey! My name is Ben and I'm in my last semester at the University of Toronto. I'
 * [Assignment 3](https://github.com/bcb420-2023/BenjaminTudor_Price/wiki/Home/Assignment-3)
 
 
-## Links
+## Misc. Useful Links
 
 * General Wiki Formatting: http://meta.wikimedia.org/wiki/Help:Editing
 * Math Markup http://meta.wikimedia.org/wiki/Help:Formula
