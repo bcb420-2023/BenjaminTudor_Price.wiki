@@ -9,17 +9,24 @@ Download and install docker, configuring a container(/image?) for use throughout
 * Start Date: 2023/01/13
 * Finish Date:
 
-## To-Do
+## Complete
 * Install Docker
 * Play with docker and figure out some of its funcitonality.
-* Pull BCB420 image from github.
+* Pull BCB420 image.
 * Create container and configure port forwarding & volumes.
 * Produce a functioning container.
+
+## To-Do
+* Find fix for Apple silicon bug.
 
 ## Progress
 
 * installed docker from the website. 
 * cloning image worked well.
+
+```console
+docker pull risserlin/bcb420-base-image
+```
 * there seems to be a warning when running the container:
 
 "The requested image's platform (linux/amd64) does not match the detected host platform (linux/arm64/v8) and no specific platform was requested"
@@ -37,13 +44,18 @@ Download and install docker, configuring a container(/image?) for use throughout
 
 ### Troubleshooting process:
 * Tried accessing via multiple browsers.
-* Tried modifying cmd to include platform
+* Tried granting docker complete file access.
+* Tried modifying cmd to include platform.
 ```console
-docker run --platform linux/amd64 -e PASSWORD=changeit -v /Users/ben/Desktop/BCB420/RProjects -p 8787:8787 risserlin/bcb420-base-image:winter2023
+docker run --platform linux/amd64 -e PASSWORD=changeit -v /Users/ben/Desktop/BCB420:/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2023
 ```
-
-
-
+* Tried removing volumes argument.
+```console
+docker run --platform linux/amd64 -e PASSWORD=changeit -p 8787:8787 risserlin/bcb420-base-image:winter2023
+```
+* Found that student on Quercus is encountering similar issue.
+* My setup is virtually complete. Just need to pin down this error, which seems to only be affecting apple silicon users.
+* Leaving this as a task for tmrw.
 
 ## Conclusion and outlook
 
