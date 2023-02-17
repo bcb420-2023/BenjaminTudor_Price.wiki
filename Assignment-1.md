@@ -1,0 +1,33 @@
+# Assignment 1
+
+## Objective
+**Find and filter a dataset from GEO.**
+
+## Time Estimate
+* Estimated Time Required:16 hrs
+* Actual Time Required:
+* Start Date: Feb 16th 2023
+* Finish Date:
+
+## To-Do
+**outline of subtasks required to finish this task**
+- Get familiar with navigating GEO through the GEOmetadb package.
+- Browse datasets until I find one I'm happy with.
+- Make post on A1 page to make sure Dr. Isserlan thinks it's ok.
+
+## Data Filtering To-Do
+- Read Paper.
+- Get familiar with structure of Data.
+- Re-format data into something that makes sense to me.
+- Check for duplicated sequences.
+- prune extremely rare reads (see week 4 slides for code).
+
+## Progress
+- I'm looking for a plant RNAseq dataset that has some relevance to synthetic biology.
+- Taking a look at the RMD tips.
+
+
+## Conclusion and outlook
+
+**What did you learn, what would you do differently next time.**
+
