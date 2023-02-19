@@ -21,6 +21,7 @@
 - Re-format data into something that makes sense to me.
 - Check for duplicated sequences.
 - prune extremely rare reads (see week 4 slides for code).
+- Visualise distribution of reads.
 
 ## Progress
 - I'm looking for a plant RNAseq dataset that has some relevance to synthetic biology.
