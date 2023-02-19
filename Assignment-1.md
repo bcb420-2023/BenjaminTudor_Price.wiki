@@ -26,6 +26,23 @@
 ## Progress
 - I'm looking for a plant RNAseq dataset that has some relevance to synthetic biology.
 - Taking a look at the RMD tips.
+- Failed to get metadatabase.
+
+````{r}
+if (!requireNamespace("BiocManager"))
+    install.packages("BiocManager", quietly=TRUE)
+
+if (!requireNamespace("GEOmetadb"))
+    BiocManager::install("GEOmetadb", quietly=TRUE)
+
+library("GEOmetadb")
+
+# If we haven't already got GEO metadata, pull it.
+if(!file.exists('GEOmetadb.sqlite')) getSQLiteFile()
+
+````
+
+- Checked forms - looks like it's an issue with the version of R and/or GEOmetadb I'm using. Going to manually unzip folder at the link
 
 
 ## Conclusion and outlook
