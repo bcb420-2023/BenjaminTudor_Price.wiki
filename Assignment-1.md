@@ -64,13 +64,14 @@ weight **is** not null
 
 ```
 
-I've constructed a SQL command to pull the datasets I'm interested in but it appears that my GEOmetadb file is out of date. It has 30000 less entries that GEO itself and that latest entry was in 2021.
+- I've constructed a SQL command to pull the datasets I'm interested in but it appears that my GEOmetadb file is out of date. It has 30000 less entries that GEO itself and that latest entry was in 2021.
 ``` 
 # View most recent additions to databse.
 results <- dbGetQuery(con,'select title, submission_date from gse order by submission_date desc')
 print("Most Recent Series:")
 knitr::kable(head(results[,]), format = "html")
 ```
+Gives:
 
 title | submission_date
 -- | --
@@ -82,8 +83,7 @@ Type I CRISPR-Cas provides robust immunity but incomplete attenuation of phage-i
 Expression factors for oxalate stimulation in HEK293T cells | 2021-10-27
 
 
-
-
+- Going to look into ways to get a more up to date file.
 
 
 
