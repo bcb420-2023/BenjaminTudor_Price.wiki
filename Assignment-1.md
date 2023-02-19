@@ -42,7 +42,56 @@ if(!file.exists('GEOmetadb.sqlite')) getSQLiteFile()
 
 ````
 
-- Checked forms - looks like it's an issue with the version of R and/or GEOmetadb I'm using. Going to manually unzip folder at the link
+- Checked forms - looks like it's an issue with the version of R and/or GEOmetadb I'm using. Going to manually unzip folder at the link.
+- Successfully installed. Starting to try and navigate it using SQL.
+- I feel like I need to learn some SQL. Taking a detour to get to know the basics.
+
+```
+**select** - used to choose columns from data.
+**from** - specifies source database(s).
+**where** - only include rows that match conditionals.
+
+some conditionals:
+height **between** x and y
+name **like** 'T_m" or **like** '%arabidopsis%'
+weight **>=** 10
+species **in** ('Human', 'Mouse')
+weight **is** not null
+
+**order by** - orders the entries based on their values. Add **desc** to invert order.
+
+**join** - combine tables, merging rows that have the same entry for some column.
+
+```
+
+I've constructed a SQL command to pull the datasets I'm interested in but it appears that my GEOmetadb file is out of date. It has 30000 less entries that GEO itself and that latest entry was in 2021.
+``` 
+# View most recent additions to databse.
+results <- dbGetQuery(con,'select title, submission_date from gse order by submission_date desc')
+print("Most Recent Series:")
+knitr::kable(head(results[,]), format = "html")
+```
+
+title | submission_date
+-- | --
+Genes expression during stem growth of Populus alba x Populus tremula var. glandulosa | 2021-10-28
+Immunomagnetic B cell isolation as a tool to study blood cell subsets and enrich B cell transcripts | 2021-10-28
+A virus-specific monocyte inflammatory phenotype is induced by SARS-CoV2 at the immune-epithelial interface | 2021-10-27
+Transcriptome analysis of Arabidopsis low molecular weight protein phosphatase mutant aph in response to Abscisic acid | 2021-10-27
+Type I CRISPR-Cas provides robust immunity but incomplete attenuation of phage-induced cellular stress | 2021-10-27
+Expression factors for oxalate stimulation in HEK293T cells | 2021-10-27
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 ## Conclusion and outlook
