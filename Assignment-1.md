@@ -96,8 +96,9 @@ Expression factors for oxalate stimulation in HEK293T cells | 2021-10-27
 - There are also a RNAs with all 0 counts? Wonder why some are NA and some are 0. Weird.
 - I'm going to remove all of the RNAs that only have NA counts and those with low counts (according to the criterion described in the edgeR package).
 - Now, onto choosing a normalization technique. Below are their methods, which will allow us to formulate reasonable assumptions about our dataset.
-Growth protocol | Stratified seeds were irradiated with white-light at 21 ºC for 3 h to induce germination and grown in darkness or continuous white light (13 µmol·m-2·s-1) at 21 ºC for 3 days before harvest.
+Method Descriptor | Description
 -- | --
+Growth protocol | Stratified seeds were irradiated with white-light at 21 ºC for 3 h to induce germination and grown in darkness or continuous white light (13 µmol·m-2·s-1) at 21 ºC for 3 days before harvest.
 Extracted molecule | polyA RNA
 Extraction protocol | Total RNA (1 µg) was extracted from whole Arabidopsis seedlings using the innuPREP Plant RNA kit (Analytik Jena BioSolutions).RNA libraries were prepared for sequencing using standard Illumina protocols
   |  
