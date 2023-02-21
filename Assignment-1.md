@@ -84,6 +84,12 @@ Expression factors for oxalate stimulation in HEK293T cells | 2021-10-27
 
 
 - Going to look into ways to get a more up to date file.
+- I think that being limited to 2021 is ok - still lots of series to choose from.
+- Have gone through about 20 series that I'd be interested in looking into. Many had too few replicates or were likely to be fairly uninteresting characteristics.
+- I've found a paper that investigates the effects of light exposure on various mutants. Seems very cool.
+- Just finished reading paper. It's fairly complicated and I've already read about 6 papers today so I think I'm going to have to come back to it to fully understand their objectives.
+- Starting to parse and filter data.
+- Wondering if RPKM is the right way to  do it given that they performed poly-a amplification?
 
 
 
