@@ -90,6 +90,28 @@ Expression factors for oxalate stimulation in HEK293T cells | 2021-10-27
 - Just finished reading paper. It's fairly complicated and I've already read about 6 papers today so I think I'm going to have to come back to it to fully understand their objectives.
 - Starting to parse and filter data.
 - Wondering if RPKM is the right way to  do it given that they performed poly-a amplification?
+- Yes. It is. Thought RPKM took into account length of transcripts - which it does not.
+- Found a bunch of counts that were NA - I'm assuming this means that there were no reads that aligned with these transcripts and we can prune them.
+- Checked that my pipeline isn't introducing the NAs - they're in the original file.
+- There are also a RNAs with all 0 counts? Wonder why some are NA and some are 0. Weird.
+- I'm going to remove all of the RNAs that only have NA counts and those with low counts (according to the criterion described in the edgeR package).
+- Now, onto choosing a normalization technique. Below are their methods, which will allow us to formulate reasonable assumptions about our dataset.
+Growth protocol | Stratified seeds were irradiated with white-light at 21 ºC for 3 h to induce germination and grown in darkness or continuous white light (13 µmol·m-2·s-1) at 21 ºC for 3 days before harvest.
+-- | --
+Extracted molecule | polyA RNA
+Extraction protocol | Total RNA (1 µg) was extracted from whole Arabidopsis seedlings using the innuPREP Plant RNA kit (Analytik Jena BioSolutions).RNA libraries were prepared for sequencing using standard Illumina protocols
+  |  
+
+Library strategy | RNA-Seq
+Library source | transcriptomic
+Library selection | cDNA
+Instrument model | Illumina HiSeq 2500
+
+
+
+Since these are poly-A amplified, we shouldn't need to account for the transcript length. 
+- Since the experimenters ensured that 1μg of RNA was extracted, we can treat our counts as being drawn from a distribution that assigns each mRNA a probability of being drawn equal to the fraction of RNAs in the entire Arabidopsis that are equal to it.
+
 
 
 
