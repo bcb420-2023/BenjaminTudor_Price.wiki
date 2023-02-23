@@ -102,8 +102,6 @@ Method Descriptor | Description
 Growth protocol | Stratified seeds were irradiated with white-light at 21 ºC for 3 h to induce germination and grown in darkness or continuous white light (13 µmol·m-2·s-1) at 21 ºC for 3 days before harvest.
 Extracted molecule | polyA RNA
 Extraction protocol | Total RNA (1 µg) was extracted from whole Arabidopsis seedlings using the innuPREP Plant RNA kit (Analytik Jena BioSolutions).RNA libraries were prepared for sequencing using standard Illumina protocols
-  |  
-
 Library strategy | RNA-Seq
 Library source | transcriptomic
 Library selection | cDNA
@@ -111,9 +109,9 @@ Instrument model | Illumina HiSeq 2500
 
 
 
-Since these are poly-A amplified, we shouldn't need to account for the transcript length. 
-- Since the experimenters ensured that 1μg of RNA was extracted, we can treat our counts as being drawn from a distribution that assigns each mRNA a probability of being drawn equal to the fraction of RNAs in the entire Arabidopsis that are equal to it.
-
+- Since these are poly-A amplified, we shouldn't need to account for the transcript length in our normalization. 
+- Since the experimenters ensured that 1μg of RNA was extracted, we can treat our counts as being drawn from a distribution that assigns each mRNA a probability of being drawn equal to its relative abundance among all mRNA molecules in the Arabidopsis.
+- I've found a cooler dataset that I think I'd rather work on for the future projects, but I've put a lot of work into exploring and filtering this one so I think I'm going to submit the current one and then maybe work on the other for the later assignments.
 
 
 
