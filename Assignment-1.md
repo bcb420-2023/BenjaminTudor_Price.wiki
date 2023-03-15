@@ -5,9 +5,9 @@
 
 ## Time Estimate
 * Estimated Time Required:16 hrs
-* Actual Time Required:
+* Actual Time Required: 24 hrs
 * Start Date: Feb 16th 2023
-* Finish Date:
+* Finish Date: Feb 22nd
 
 ## To-Do
 **outline of subtasks required to finish this task**
@@ -125,4 +125,6 @@ Instrument model | Illumina HiSeq 2500
 ## Conclusion and outlook
 
 **What did you learn, what would you do differently next time.**
+
+Add headers and figure descriptor.
 
