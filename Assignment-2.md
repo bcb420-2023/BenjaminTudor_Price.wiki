@@ -5,9 +5,9 @@
 
 ## Time Estimate
 * Estimated Time Required: 12 hrs
-* Actual Time Required:
+* Actual Time Required: 16 hrs
 * Start Date: Mar 12th
-* Finish Date:
+* Finish Date: Mar 17th
 
 ## To-Do
 PART 1: Conduct differential expression analysis with your normalized expression set from Assignment #1. Define your model design to be used to calculate differential expression - revisit your MDS plot from Assignment #1 to demonstrate your choice of factors in your model.
@@ -33,7 +33,8 @@ PART 2: With your significantly up-regulated and down-regulated set of genes run
 - Limma seems easier so I'm going to do that.
 - BH or the  Benjamini and Hochberg method seems to be the most popular - going to use that. I may choose a more stringent method later given the number of hits I'm getting.
 - Looking good!
-- Just going to use geo function dataset.
+- Just going to use go pathway dataset.
+- Docker seems to freeze during complilation. Not quite sure what to do abt this.
 
 
 
