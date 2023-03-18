@@ -1,7 +1,8 @@
 # Activity Name
 
 ## Objective
-**insert objective here**
+
+Find differentially regulated genes and GO pathways that they're preferentially enriched for.
 
 ## Time Estimate
 * Estimated Time Required: 12 hrs
@@ -12,16 +13,16 @@
 ## To-Do
 PART 1: Conduct differential expression analysis with your normalized expression set from Assignment #1. Define your model design to be used to calculate differential expression - revisit your MDS plot from Assignment #1 to demonstrate your choice of factors in your model.
 
+DONE
 
 
 PART 2: With your significantly up-regulated and down-regulated set of genes run a thresholded gene set enrichment analysis
 
-- Which method did you choose and why?
-- What annotation data did you use and why? What version of the annotation are you using?
-- How many genesets were returned with what thresholds?
-- Run the analysis using the up-regulated set of genes, and the down-regulated set of genes separately. How do these results compare to using the whole list (i.e all differentially expressed genes together vs. the up-regulated and down regulated differentially expressed genes separately)?
-- Present your results with the use of tables and screenshots. All figures should have appropriate figure legends.
-- If using figures create a figures directory in your repo and make sure all references to the figures are relative in your Rmarkdown notebook.
+DONE
+
+PART 3
+
+DONE
 
 ## Progress
 **interesting observations, or things you'd like to remember. if writing code, include reproducible procedures.**
