@@ -18,6 +18,7 @@ Hey! My name is Ben and I'm in my last semester at the University of Toronto. I'
 
 * [Entry Format](https://github.com/bcb420-2023/BenjaminTudor_Price/wiki/Entry-Format)
 * [G-Profiler](https://github.com/bcb420-2023/BenjaminTudor_Price/wiki/G-Profiler)
+* [GSEA](https://github.com/bcb420-2023/BenjaminTudor_Price/wiki/GSEA)
 
 ### Setup
 
