@@ -1,8 +1,3 @@
-# Activity Name
-
-## Objective
-**insert objective here**
-
 ## Time Estimate
 * Estimated Time Required: 30 mins
 * Actual Time Required: 30 mins
