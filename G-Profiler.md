@@ -5,9 +5,7 @@
 
 ## Time Estimate
 * Estimated Time Required: 30 mins
-* Actual Time Required:
-* Start Date: Apr 6th
-* Finish Date:
+* Actual Time Required: 30 mins
 
 ## Notes
 - Selected setting "Choose Ensembl ID with most go annotations" for ambiguous genes. 
