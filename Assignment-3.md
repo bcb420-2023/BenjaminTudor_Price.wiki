@@ -57,8 +57,8 @@ Using your results from your non-thresholded gene set enrichment analysis visual
 - Much of the dark matter detected is annotated when I google it - not sure why.
 - Trying to find OFFICAL gene names, which I presume are what TAIR uses.
 - Annoyingly, none of the TAIR database packages store the official gene name.
-- I have concluded that science is anarchic.
-- Fixed by searching using ALL gene names in addition to the locus.
+- I have concluded that science is anarchic and that there are no official gene names - only vibes.
+- Fixed by searching using ALL gene names in addition to the locus ID.
 - Still many are annotated...
 - All of the remaining genes that are annotated are annotated via electronic annotations!!
 - Not going to include the electronic annotations - they do explain much of the dark matter though, but likely at a lower quality.
