@@ -6,9 +6,9 @@ Complete non-thresholded analysis of datasets and visualise pathways in cytoscap
 
 ## Time Estimate
 * Estimated Time Required: 12 hrs
-* Actual Time Required:
+* Actual Time Required: 2 0hrs
 * Start Date: Wed Apr 5th
-* Finish Date:
+* Finish Date: Apr 9th
 
 ## To-Do
 ### NT GSEA
@@ -52,6 +52,14 @@ Using your results from your non-thresholded gene set enrichment analysis visual
 - Realized I din't apply -log to p values in rank file. Fixing...
 - OK! Analysis complete.
 
+### Cytoscape
+- Here we go!
+- Not Quite sure what "Publication quality looks like". Finding some examples.
+- Found https://www.nature.com/articles/s41596-018-0103-9
+- I've manually annotated the data. Looks pretty good! Might need some more support to back up the categories (even though these are fairly obvious), but seems just as rigorous as looking for enriched words.
+- Spent some time faffing around with the automtic annotator. Seems to have a few bugs. Fixed by restarting a few times.
+
+
 ### Genetic Dark Matter Characterisation
 - Ran into a whole bunch of problems.
 - Much of the dark matter detected is annotated when I google it - not sure why.
@@ -63,18 +71,15 @@ Using your results from your non-thresholded gene set enrichment analysis visual
 - All of the remaining genes that are annotated are annotated via electronic annotations!!
 - Not going to include the electronic annotations - they do explain much of the dark matter though, but likely at a lower quality.
 
+- Found a massive bug that resolves the above. Using annotations that use locus id instead of gene names.
+- Fixed this.
+- Had to re-do much of the assignment. Gene names suck! Always use ensembl IDs.
 
-## Solutions
 
-### Non-thresholded Gene set enrichment analysis
 
-1. I used GSEA V-4.3.2 to test my ranked genes for enrichment to the GOBP database (BioMart releases/2022-12-04).
-<img width="852" alt="Screenshot 2023-04-07 at 6 39 18 PM" src="https://user-images.githubusercontent.com/67123247/230687327-d0024d77-de2a-4405-9bfb-441d9bbc933f.png">
-
-2. 
 
 
 ## Conclusion and outlook
 
-**What did you learn, what would you do differently next time.**
+Use standardized naming systems.
 
