@@ -1,13 +1,11 @@
 # Activity Name
 
 ## Objective
-**insert objective here**
-
 ## Time Estimate
 * Estimated Time Required: 1hr
-* Actual Time Required:
+* Actual Time Required: 2hr
 * Start Date: Apr 11th
-* Finish Date:
+* Finish Date:Apr 11th
 
 ## To-Do
 Explain the reasons for using each of the above parameters.
@@ -57,7 +55,6 @@ leading edge length * percentage of gene hits = 76 * 0.58 = 44.08; so roughly 44
 
 
 
-## Conclusion and outlook
+## Refs
 
-**What did you learn, what would you do differently next time.**
-
+Subramanian, A., Tamayo, P., Mootha, V. K., Mukherjee, S., Ebert, B. L., Gillette, M. A., Paulovich, A. G., Pomeroy, S. L., Golub, T. R., Lander, E. S., & Mesirov, J. P. (2005b). Gene set enrichment analysis: A knowledge-based approach for interpreting genome-wide expression profiles. Proceedings of the National Academy of Sciences of the United States of America, 102(43), 15545–15550. https://doi.org/10.1073/pnas.0506580102
