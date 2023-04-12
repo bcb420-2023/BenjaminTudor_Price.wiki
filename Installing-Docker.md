@@ -5,9 +5,9 @@ Download and install docker, configuring a container(/image?) for use throughout
 
 ## Time Estimate
 * Estimated Time Required: 1.5
-* Actual Time Required: 
+* Actual Time Required: 2
 * Start Date: 2023/01/13
-* Finish Date:
+* Finish Date: 2023/04/11
 
 ## Complete
 * Install Docker
