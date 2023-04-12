@@ -28,6 +28,16 @@ What is the top gene associated with this geneset.
 1. These filters help remove uninteresting and or uninformative terms that may be significantly enriched within our dataset. Since GO terms are (loosely) hierarchical, we will find many significant enrichments for large parent terms that aren't particularly specific. This can be useful depending on what question we'd like to answer with our analysis, but in this case we want low-level specifics. Important to note that there are no hard and fast rules here.
 
 2. 
+
+See below table for answers for Q2
+
+
+NAME | GS<br> follow link to MSigDB | GS DETAILS | SIZE | ES | NES | NOM p-val | FDR q-val | FWER p-val | RANK AT MAX | LEADING EDGE
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+
+
+
+
 MENSCHYMAL:
 
 HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION%MSIGDB_C2%HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION | HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION%MSIGDB_C2%HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION | Details ... | 145 | 0.8635254 | 2.573211 | 0.0 | 0.0 | 0.0 | 1024 | tags=57%, list=7%, signal=60%
