@@ -43,13 +43,15 @@ MENSCHYMAL:
 HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION%MSIGDB_C2%HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION | HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION%MSIGDB_C2%HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION | Details ... | 145 | 0.8635254 | 2.573211 | 0.0 | 0.0 | 0.0 | 1024 | tags=57%, list=7%, signal=60%
 -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
 
+leading edge length * percentage of gene hits = 145 * 0.57 = 82.65; so roughly 83 genes.
+
 
 IMMUNOREACTIVE:
 
 COLLAGEN FIBRIL ORGANIZATION%GOBP%GO:0030199 | COLLAGEN FIBRIL ORGANIZATION%GOBP%GO:0030199 | Details ... | 76 | 0.8839284 | 2.4307454 | 0.0 | 0.0 | 0.0 | 900 | tags=58%, list=6%, signal=61%
 -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
 
-
+leading edge length * percentage of gene hits = 76 * 0.58 = 44.08; so roughly 44 genes in leading edge.
 
 
 
