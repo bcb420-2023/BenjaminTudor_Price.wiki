@@ -58,6 +58,7 @@ docker run --platform linux/amd64 -e PASSWORD=changeit -p 8787:8787 risserlin/bc
 * Leaving this as a task for tmrw.
 * Looks like there's an error specific to Apple Silicon Macs that prevents them from connecting to Rstudio for some reason - so I've spent the  course running my code from the docker by adding my project directory as a volume to the container.
 * Fiddled around and managed to get my docker file running.
+
 `FROM risserlin/bcb420-base-image
 
 RUN R -e 'BiocManager::install(c("DESeq2", "pheatmap"))'`
