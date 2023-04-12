@@ -61,7 +61,7 @@ docker run --platform linux/amd64 -e PASSWORD=changeit -p 8787:8787 risserlin/bc
 
 `FROM risserlin/bcb420-base-image
 
-RUN R -e 'BiocManager::install(c("DESeq2", "pheatmap"))'`
+`RUN R -e 'BiocManager::install(c("DESeq2", "pheatmap"))'``
 
 `$ docker build - < cust_docker`
 
